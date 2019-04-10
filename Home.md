@@ -26,5 +26,6 @@ The exit codes of this program are negative numbers in the order that I thought 
 
 `-3`: The Arguments given were either too many or too few. One (1) argument is expected.
 
+`-4`: (since v1.0.1) The binary string given contained a non binary value. (e.g. 2)
 ## 2. Examples
 `$ longBinaryStreamToHex.exe 10101111` returns 0 and prints AF to the console.
